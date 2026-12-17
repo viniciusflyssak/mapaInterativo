@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17 05:51 UTC",
+ "updated": "2026-12-17 13:03 UTC",
  "cameras": {
-  "nyc": 973,
-  "iowa": 1242,
   "tfl": 889,
-  "digitraffic": 810,
-  "nzta": "erro: <urlopen error [Errno 111] Connection refused>",
+  "nyc": 974,
+  "iowa": 1238,
+  "digitraffic": 809,
   "drivebc": 1054,
+  "nzta": 252,
   "caltrans": 3455
  },
  "probe": {}
