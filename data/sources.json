@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18 21:58 UTC",
+ "updated": "2026-12-19 05:11 UTC",
  "cameras": {
-  "tfl": 889,
-  "nyc": 974,
-  "iowa": 1238,
-  "digitraffic": 809,
   "drivebc": 1049,
-  "nzta": 246,
+  "tfl": 889,
+  "iowa": 1238,
+  "digitraffic": 810,
+  "nyc": 973,
+  "nzta": 244,
   "caltrans": 3457
  },
  "probe": {}
