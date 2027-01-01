@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31 19:51 UTC",
+ "updated": "2027-01-01 06:53 UTC",
  "cameras": {
   "drivebc": 1051,
-  "digitraffic": 808,
-  "iowa": 1236,
   "tfl": 889,
-  "nzta": 250,
-  "caltrans": 3459,
-  "nyc": "erro: <urlopen error timed out>"
+  "iowa": 1236,
+  "digitraffic": 808,
+  "nyc": 976,
+  "nzta": 242,
+  "caltrans": 3459
  },
  "probe": {}
 }
